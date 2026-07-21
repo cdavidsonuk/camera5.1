@@ -1,10 +1,10 @@
-CAMERAV5 VERSION 5.1 UPDATE
+CAMERA VERSION 6.0
 
-1. Download and extract this ZIP.
-2. Open the extracted folder.
-3. Select all files and folders.
-4. Open the camerav5 repository on GitHub.
-5. Choose Add file → Upload files.
-6. Upload everything and allow GitHub to replace files with matching names.
-7. Commit the changes.
-8. Wait one or two minutes, then refresh the GitHub Pages site with Ctrl+F5.
+1. Download and extract the ZIP.
+2. Select all extracted files and folders.
+3. Open the camerav5 GitHub repository.
+4. Choose Add file → Upload files.
+5. Upload everything and replace matching files.
+6. Commit the changes.
+7. Wait one or two minutes.
+8. Refresh https://cdavidsonuk.github.io/camerav5/ using Ctrl+F5.

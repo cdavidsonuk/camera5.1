@@ -13,14 +13,15 @@
 <link rel="stylesheet" href="css/v5-phase2.css">
 <link rel="stylesheet" href="css/v5-phase3.css">
 <link rel="stylesheet" href="css/v5-phase4.css">
+<link rel="stylesheet" href="css/v6.css">
 </head>
 <body>
 <main class="app">
 <header class="topbar">
   <div>
     <span class="eyebrow">PhotographyCourses.com</span>
-    <h1>Pro Camera <b>v5.1</b></h1>
-    <p>Version 5.1 — realistic browser camera interface</p>
+    <h1>Pro Camera <b>v6.0</b></h1>
+    <p>Version 6.0 — professional interactive camera simulator</p>
   </div>
   <div class="status">
     <span id="engineStatus">Loading camera interface…</span>
@@ -359,6 +360,101 @@
 <article class="v5p4-plan-card"><div><span>PERSONALISED PLAN</span><h3 id="v5p4PlanTitle">Complete your first evaluated mission</h3></div><p id="v5p4PlanText">Phase 4 uses mission scores to recommend the next lesson and practice settings.</p></article>
 </section>
 <div id="v5p4CertificateModal" class="v5p4-modal" hidden><div class="v5p4-backdrop" data-close-certificate></div><article class="v5p4-certificate-wrap"><button class="v5p4-close" data-close-certificate>×</button><div id="v5p4CertificatePaper" class="v5p4-certificate-paper"><span>PHOTOGRAPHYCOURSES.COM</span><h2>Certificate of Completion</h2><p>This certifies that</p><h3 id="v5p4CertificateName">Student Name</h3><p>has successfully completed</p><h4>Master Your Camera: Virtual Camera Practical</h4><div class="v5p4-cert-details"><span id="v5p4CertificateDate"></span><span id="v5p4CertificateCode"></span></div></div><button id="v5p4PrintCertificate" class="v5-primary">Print or save as PDF</button></article></div>
+
+<section class="v6-shell" aria-labelledby="v6Title">
+  <div class="v6-head">
+    <div>
+      <span class="v5-kicker">VERSION 6.0</span>
+      <h2 id="v6Title">Professional shooting lab</h2>
+      <p>Practise autofocus, metering, lens control, lighting and weather decisions inside a more realistic camera workflow.</p>
+    </div>
+    <div class="v6-status"><span></span><strong>Interactive engine active</strong></div>
+  </div>
+
+  <div class="v6-grid">
+    <article class="v5-card">
+      <h3>Autofocus system</h3>
+      <label>AF area
+        <select id="v6AfArea">
+          <option value="single">Single point</option>
+          <option value="zone">Zone AF</option>
+          <option value="wide">Wide area</option>
+          <option value="tracking">Subject tracking</option>
+        </select>
+      </label>
+      <label>AF sensitivity
+        <input id="v6AfSensitivity" type="range" min="1" max="5" value="3">
+      </label>
+      <div id="v6AfGrid" class="v6-af-grid" aria-label="45 point autofocus selector"></div>
+      <small id="v6AfLabel">Centre AF point selected</small>
+    </article>
+
+    <article class="v5-card">
+      <h3>Lens controls</h3>
+      <label>Zoom
+        <input id="v6Zoom" type="range" min="24" max="200" step="1" value="50">
+        <output id="v6ZoomOut">50mm</output>
+      </label>
+      <label>Manual focus
+        <input id="v6ManualFocus" type="range" min="0" max="100" value="50">
+        <output id="v6FocusOut">50%</output>
+      </label>
+      <label class="switch-row"><span>Focus peaking</span><input id="v6Peaking" type="checkbox"></label>
+    </article>
+
+    <article class="v5-card">
+      <h3>Lighting and weather</h3>
+      <label>Weather
+        <select id="v6Weather">
+          <option value="clear">Clear</option>
+          <option value="cloudy">Cloudy</option>
+          <option value="mist">Mist</option>
+          <option value="rain">Rain</option>
+          <option value="golden">Golden hour</option>
+          <option value="blue">Blue hour</option>
+        </select>
+      </label>
+      <label>Light direction
+        <select id="v6LightDirection">
+          <option value="front">Front light</option>
+          <option value="side">Side light</option>
+          <option value="back">Backlight</option>
+        </select>
+      </label>
+      <label>Light intensity
+        <input id="v6LightIntensity" type="range" min="20" max="140" value="100">
+      </label>
+    </article>
+
+    <article class="v5-card">
+      <h3>Professional display</h3>
+      <label class="switch-row"><span>Histogram</span><input id="v6HistogramToggle" type="checkbox" checked></label>
+      <label class="switch-row"><span>Rule-of-thirds grid</span><input id="v6GridToggle" type="checkbox"></label>
+      <label class="switch-row"><span>Highlight warning</span><input id="v6HighlightToggle" type="checkbox"></label>
+      <label class="switch-row"><span>Electronic level</span><input id="v6LevelToggle" type="checkbox"></label>
+    </article>
+
+    <article class="v5-card">
+      <h3>Instructor analysis</h3>
+      <div class="v6-score-ring"><strong id="v6ShotScore">—</strong><span>shot score</span></div>
+      <h4 id="v6CoachTitle">Take a photograph</h4>
+      <p id="v6CoachText">The Version 6 instructor will analyse focus, exposure, motion, lens choice and composition.</p>
+      <button id="v6Analyse" class="v5-primary">Analyse latest photo</button>
+    </article>
+
+    <article class="v5-card">
+      <h3>Quick assignments</h3>
+      <div class="v6-assignment-buttons">
+        <button data-v6-assignment="portrait">Professional portrait</button>
+        <button data-v6-assignment="action">Freeze action</button>
+        <button data-v6-assignment="landscape">Deep-focus landscape</button>
+        <button data-v6-assignment="night">Low-light city</button>
+      </div>
+      <small id="v6AssignmentText">Choose an assignment to load its scene and recommended starting settings.</small>
+    </article>
+  </div>
+</section>
+
 <section class="academy-section">
   <div class="panel academy-head">
     <div>
@@ -550,6 +646,7 @@
 <script defer src="js/v5-phase2.js"></script>
 <script defer src="js/v5-phase3.js"></script>
 <script defer src="js/v5-phase4.js"></script>
+<script defer src="js/v6.js"></script>
 <script src="js/academy.js"></script>
 <script src="js/coach.js"></script>
 </body>
