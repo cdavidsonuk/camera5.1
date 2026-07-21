@@ -14,14 +14,16 @@
 <link rel="stylesheet" href="css/v5-phase3.css">
 <link rel="stylesheet" href="css/v5-phase4.css">
 <link rel="stylesheet" href="css/v6.css">
+<link rel="stylesheet" href="css/v6-1.css">
+<link rel="stylesheet" href="css/v6-2.css">
 </head>
 <body>
 <main class="app">
 <header class="topbar">
   <div>
     <span class="eyebrow">PhotographyCourses.com</span>
-    <h1>Pro Camera <b>v6.0</b></h1>
-    <p>Version 6.0 — professional interactive camera simulator</p>
+    <h1>Pro Camera <b>v6.2</b></h1>
+    <p>Version 6.2 — advanced photography simulation engine</p>
   </div>
   <div class="status">
     <span id="engineStatus">Loading camera interface…</span>
@@ -455,6 +457,63 @@
   </div>
 </section>
 
+
+<section class="v62-shell" aria-labelledby="v62Title">
+  <div class="v62-head">
+    <div><span class="v5-kicker">VERSION 6.2</span><h2 id="v62Title">Advanced simulation engine</h2><p>Practise optical, environmental and moving-subject decisions with measurable technical feedback.</p></div>
+    <strong id="v62EngineState">Simulation ready</strong>
+  </div>
+  <div class="v62-grid">
+    <article class="v5-card">
+      <h3>Optical behaviour</h3>
+      <label>Subject distance<input id="v62SubjectDistance" type="range" min="1" max="50" step=".5" value="8"><output id="v62SubjectDistanceOut">8.0m</output></label>
+      <label>Background distance<input id="v62BackgroundDistance" type="range" min="2" max="100" step="1" value="30"><output id="v62BackgroundDistanceOut">30m</output></label>
+      <label>Sensor format<select id="v62Sensor"><option value="full">Full frame</option><option value="aps">APS-C</option><option value="m43">Micro Four Thirds</option></select></label>
+      <div class="v62-metrics"><span>Depth of field</span><strong id="v62Dof">—</strong><span>Hyperfocal</span><strong id="v62Hyperfocal">—</strong><span>Diffraction</span><strong id="v62Diffraction">—</strong></div>
+    </article>
+    <article class="v5-card">
+      <h3>Moving subject</h3>
+      <label>Subject speed<input id="v62Speed" type="range" min="0" max="100" value="20"><output id="v62SpeedOut">20 km/h</output></label>
+      <label>Movement<select id="v62Movement"><option value="across">Across frame</option><option value="toward">Toward camera</option><option value="away">Away from camera</option></select></label>
+      <label class="switch-row"><span>Panning technique</span><input id="v62Panning" type="checkbox"></label>
+      <div class="v62-motion-stage"><i id="v62MovingSubject"></i></div>
+      <small id="v62MotionAdvice">Choose a shutter speed fast enough for the subject.</small>
+    </article>
+    <article class="v5-card">
+      <h3>Dynamic range</h3>
+      <label>Scene contrast<input id="v62Contrast" type="range" min="4" max="18" step=".5" value="10"><output id="v62ContrastOut">10 EV</output></label>
+      <label>Highlight recovery<input id="v62Highlights" type="range" min="0" max="100" value="0"></label>
+      <label>Shadow recovery<input id="v62Shadows" type="range" min="0" max="100" value="0"></label>
+      <div class="v62-range-bar"><i id="v62RangeFill"></i></div>
+      <small id="v62RangeAdvice">The scene is within the simulated sensor range.</small>
+    </article>
+    <article class="v5-card">
+      <h3>Flash and modifier</h3>
+      <label>Flash mode<select id="v62FlashMode"><option value="off">Off</option><option value="ttl">TTL</option><option value="manual">Manual</option></select></label>
+      <label>Flash power<input id="v62FlashPower" type="range" min="1" max="100" value="25"><output id="v62FlashOut">1/4 power</output></label>
+      <label>Modifier<select id="v62Modifier"><option value="none">Bare flash</option><option value="softbox">Softbox</option><option value="umbrella">Umbrella</option><option value="reflector">Reflector</option></select></label>
+      <label>Flash direction<select id="v62FlashDirection"><option value="front">Front</option><option value="bounce">Bounce</option><option value="side">Side</option></select></label>
+    </article>
+    <article class="v5-card">
+      <h3>Technical report</h3>
+      <div class="v62-report">
+        <span>Exposure latitude</span><strong id="v62Latitude">—</strong>
+        <span>Motion result</span><strong id="v62MotionResult">—</strong>
+        <span>Noise estimate</span><strong id="v62Noise">—</strong>
+        <span>Lens character</span><strong id="v62LensCharacter">—</strong>
+      </div>
+      <button id="v62Evaluate" class="v5-primary">Evaluate simulation</button>
+    </article>
+    <article class="v5-card">
+      <h3>Scenario generator</h3>
+      <label>Photography type<select id="v62ScenarioType"><option value="wedding">Wedding</option><option value="sports">Sports</option><option value="wildlife">Wildlife</option><option value="street">Street</option><option value="macro">Macro</option><option value="astro">Astrophotography</option></select></label>
+      <button id="v62Generate">Generate practice scenario</button>
+      <h4 id="v62ScenarioTitle">Wedding portrait outdoors</h4>
+      <p id="v62ScenarioText">Balance a bright background with flattering subject light and secure focus on the eyes.</p>
+    </article>
+  </div>
+</section>
+
 <section class="academy-section">
   <div class="panel academy-head">
     <div>
@@ -647,6 +706,8 @@
 <script defer src="js/v5-phase3.js"></script>
 <script defer src="js/v5-phase4.js"></script>
 <script defer src="js/v6.js"></script>
+<script defer src="js/v6-1.js"></script>
+<script defer src="js/v6-2.js"></script>
 <script src="js/academy.js"></script>
 <script src="js/coach.js"></script>
 </body>

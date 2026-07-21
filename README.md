@@ -1,21 +1,19 @@
-# PhotographyCourses Camera — Version 6.0
+# PhotographyCourses Camera — Version 6.2
 
-Version 6 builds on the working Version 5.1 browser camera and adds a professional shooting lab.
+Version 6.2 includes Version 6.1 and adds an advanced training simulation layer.
 
-## New features
-- 45-point autofocus selector
-- Single-point, zone, wide-area and tracking AF modes
-- AF sensitivity control
-- Interactive zoom and manual-focus controls
-- Focus peaking
-- Clear, cloudy, mist, rain, golden-hour and blue-hour conditions
-- Front, side and back-light choices
-- Adjustable light intensity
-- Histogram, thirds grid, highlight warnings and electronic level
-- Shot scoring and instructor feedback
-- Portrait, action, landscape and night assignments
-- Animated camera dials
-- Persistent Version 6 settings
+## New in 6.2
+- Depth-of-field and hyperfocal calculations
+- Sensor-format comparison
+- Diffraction warnings
+- Moving-subject speed simulation
+- Panning mode
+- Dynamic-range and clipping analysis
+- Highlight and shadow recovery controls
+- Flash power, direction and modifier controls
+- Noise, motion and lens-character reports
+- Scenario generator for weddings, sport, wildlife, street, macro and astrophotography
+- Technical simulation scoring
 
-## Upload
-Extract the ZIP and upload every file and folder inside it to the root of the `camerav5` GitHub repository. Allow GitHub to replace matching files.
+## Honest limitation
+This is a sophisticated browser teaching simulator, not a physically perfect optical renderer. True cinematic real-time ray tracing, animated people and a fully photorealistic licensed camera model require specialist 3D assets and a larger production build.
